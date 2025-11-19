@@ -1,0 +1,183 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Epilogue", sans-serif;
+}
+
+html{
+    overflow: hidden;
+    scroll-behavior: smooth;
+}
+
+header{
+    background:hsl(0, 0%, 98%);
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+
+.marge{
+    margin: 10px 5px
+}
+
+.flex img{
+  margin: auto 0;
+}
+
+.marge .flex{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+ul{
+    list-style: none;
+    background: transparent;
+}
+
+ul li{
+    display: inline-block;
+    position: relative;
+}
+
+ul li a{
+    display: block;
+    padding: 20px 25px;
+    text-decoration: none;
+    color: #000;
+    font-size: 17px;
+}
+
+ul li ul.dropdown li{
+    display: block;  
+}
+
+.dropdown img{
+    padding-right: 7px;
+    text-align: center;
+}
+
+.dropdown p{
+    cursor: pointer;
+}
+
+ul li ul.dropdown{
+    width: 100%;
+    height: auto;
+    background: #fff;
+    position: absolute;
+    z-index: 1;
+    display: none;
+    box-shadow: 0 0 10px #000;
+    border-radius: 10px;
+    padding: 10px;
+    line-height: 2rem;
+}
+
+ul li a:hover{
+    background: hsl(0, 0%, 98%);
+}
+
+ul li:hover ul.dropdown {
+    display: block;
+}
+
+.flex .login a{
+    text-decoration: none;
+    color: #000;
+    transition: .3s;
+}
+
+.flex .login{
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.flex .login:hover a{
+    color: #fff;
+    text-shadow: 0 0 5px #000;
+}
+
+.flex .register{
+    border-radius: 15px;
+    padding: 8px 15px;
+    background-color: #fff;
+    color: #000;
+    border: 2px solid #000;
+    cursor: pointer;
+}
+
+.hero{
+    background: hsl(0, 0%, 98%);
+    min-height: 100vh;
+    width: 100%;
+}
+
+.hero .merge{
+    width: 80%;
+    padding: 10rem;
+}
+
+.merge .flexbox{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.flexbox .wrapper{
+    width: 50%;
+    margin-top: 0;
+}
+
+.flexbox .wrapper img{
+    max-width: 500px;
+    height: 480px;
+    aspect-ratio: 1;
+    object-fit: contain;
+    margin-left: 200px;
+}
+
+.flexbox .text-handling{
+   width: 100%;
+}
+
+.flexbox .text-handling h1{
+    font-weight: bolder;
+    font-size: 60px;
+    width: 100%;
+}
+
+.flexbox .text-handling p{
+    font-weight: 500;
+    font-size: 18px;
+    width: 100%;
+    padding: 30px;
+    padding-left: 0;
+    line-height: 1.5rem;
+}
+
+.flexbox .text-handling .butt{
+    margin-bottom: 5rem;
+}
+
+.flexbox .text-handling .Learn{
+    padding: 12px 22px;
+    border-radius: 10px;
+    border: 1px solid #000;
+    color: #000;
+    background: transparent;
+    transition: .4s;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.flexbox .text-handling .Learn:hover{
+    background: #000;
+    color: #fff;
+    border: 2px solid #000;
+}
+
+.flexbox .images{
+    min-width: 40%;
+}
